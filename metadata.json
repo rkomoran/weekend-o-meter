@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Id": "com.github.rkomoran.weekendometer",
+        "Name": "Weekend-O-Meter",
+        "Description": "Beer timer until the next weekend (KDE port of the GNOME Weekend-O-Meter extension)",
+        "Icon": "chronometer",
+        "Category": "Date and Time",
+        "License": "GPL-2.0+",
+        "Version": "1.0",
+        "Website": "https://github.com/coffeverton/weekend-o-meter",
+        "Authors": [
+            { "Name": "rkomoran" },
+	    { "Name": "coffeverton (original GNOME extension and icons)" }
+        ]
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
