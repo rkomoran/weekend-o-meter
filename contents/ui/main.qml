@@ -66,8 +66,8 @@ PlasmoidItem {
         onTriggered: root.refresh()
     }
 
-    toolTipMainText: "Weekend-O-Meter"
-    toolTipSubText: root.status
+    toolTipMainText: ""
+    toolTipSubText: ""
 
     preferredRepresentation: compactRepresentation
 
@@ -75,7 +75,6 @@ PlasmoidItem {
         Layout.minimumWidth: Kirigami.Units.iconSizes.small
         Layout.minimumHeight: Kirigami.Units.iconSizes.small
         hoverEnabled: true
-        onClicked: root.expanded = !root.expanded
 
         Image {
             anchors.fill: parent
