@@ -7,7 +7,7 @@
         "Category": "Date and Time",
         "License": "GPL-2.0+",
         "Version": "1.0",
-        "Website": "https://github.com/coffeverton/weekend-o-meter",
+        "Website": "https://github.com/rkomoran/weekend-o-meter",
         "Authors": [
             { "Name": "rkomoran" },
 	    { "Name": "coffeverton (original GNOME extension and icons)" }
