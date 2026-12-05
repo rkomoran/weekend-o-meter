@@ -10,7 +10,7 @@ A beer glass in your panel that fills up Monday to Friday and drains over the we
 Right-click your panel → **Add Widgets…** → **Get New Widgets** → **Download New Plasma Widgets**, search for **Weekend-O-Meter** and click **Install**.
 
 ### From the KDE Store
-Download the `.plasmoid` file from the [KDE Store](STORE-LINK), then run:
+Download the `.plasmoid` file from the [KDE Store](https://store.kde.org/p/2383551), then run:
 
 ```bash
 kpackagetool6 -t Plasma/Applet -i weekend-o-meter.plasmoid
